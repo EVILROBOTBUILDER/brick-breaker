@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#070914" />
+    <meta name="description" content="Brick Breaker — an original-code arcade paddle and bricks game." />
+    <title>Brick Breaker — Arcade Cabinet</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="960" height="640" aria-label="Brick Breaker game screen"></canvas>
+      <div id="hud" class="hidden">
+        <span>SCORE <b id="score">0</b></span>
+        <span>BEST <b id="best">0</b></span>
+        <span>LEVEL <b id="level">1</b></span>
+        <span>LIVES <b id="lives">3</b></span>
+        <span id="combo" class="combo"></span>
+      </div>
+      <div id="banner" class="hidden"></div>
+
+      <section id="title" class="screen">
+        <div class="panel">
+          <p class="kicker">ORIGINAL CODE · ORIGINAL ART · NO ASSETS</p>
+          <h1>BRICK<br /><span>BREAKER</span></h1>
+          <p class="sub">A pocket arcade paddle-and-bricks cabinet.</p>
+          <button id="play" class="primary">INSERT COIN — PLAY</button>
+          <div class="controls">
+            <span><kbd>←</kbd><kbd>→</kbd> / <kbd>WASD</kbd> move</span>
+            <span><kbd>MOUSE</kbd> / <kbd>TOUCH</kbd> drag</span>
+            <span><kbd>P</kbd> pause · <kbd>M</kbd> mute · <kbd>SPACE</kbd> launch</span>
+          </div>
+          <p class="tiny">Break every brick. Catch the WIDE and MULTI capsules.</p>
+        </div>
+      </section>
+
+      <section id="paused" class="screen hidden">
+        <div class="panel small-panel">
+          <h2>PAUSED</h2>
+          <p>Press P to resume.</p>
+        </div>
+      </section>
+
+      <section id="gameover" class="screen hidden">
+        <div class="panel">
+          <p class="kicker">CREDITS EXHAUSTED</p>
+          <h2>GAME OVER</h2>
+          <p>Final score <b id="final-score">0</b> · Best <b id="final-best">0</b></p>
+          <button id="restart" class="primary">PLAY AGAIN</button>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
